@@ -1,0 +1,10 @@
+[package]
+name = "minikafka"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.40", features = ["full"] }
+tokio-util = { version = "0.7", features = ["codec"] }
+bytes = "1.7"
+hdrhistogram = "7.5"
